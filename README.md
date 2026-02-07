@@ -1,5 +1,3 @@
-﻿# xauusd-bot
-
 # XAUUSD-BOT
 
 A small aggressive scalping bot for XAUUSD using MetaTrader5 (MT5).
@@ -87,3 +85,4 @@ If `git push` fails, check that a remote is configured and you have push permiss
 ---
 
 If you want, I can also add a CI check or a small `run_local.ps1` helper to simplify starting the bot.
+
